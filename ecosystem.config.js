@@ -34,7 +34,7 @@ module.exports = {
       args: "start -p 6003 -H 127.0.0.1",
       cwd: path.join(BASE, "pricepick-cms-prod"),
       exec_mode: "cluster",
-      instances: 4,
+      instances: 3,
       autorestart: true,
       watch: false,
       max_memory_restart: "2G",
