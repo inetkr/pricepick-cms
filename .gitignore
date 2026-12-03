@@ -38,3 +38,6 @@ build
 .unimportedrc.json
 tsconfig.tsbuildinfo
 public/firebase-messaging-sw.js
+
+# deploy
+deploy
